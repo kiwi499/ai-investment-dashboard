@@ -13,7 +13,7 @@
       <p>GitHub Pages 仅提供静态文件，不运行 Python，也不能保管 DeepSeek API 密钥。在线版的趋势、排行、矩阵、年度对照和 PCA 可直接使用；自然语言问答不在本站开放。</p></section>
     <section class="section"><div class="section-title"><div><h2>代码与运行边界</h2></div></div><article class="panel">
       <p>页面数据由 <a href="./static-data.json">静态快照</a>提供；<a href="./static-data.js">浏览器计算代码</a>生成领域矩阵与跨年度差额，本站不请求 AI 接口。公开仓库另保存
-        <a href="./code-and-data/server.py">Python 本地服务</a>及<a href="./code-and-data/ai_assistant.py">受约束的 DeepSeek 问答代码</a>，供审阅与本地复现；它们不是在线服务。</p>
+        <a href="https://github.com/kiwi499/ai-investment-dashboard/blob/main/code-and-data/server.py">Python 本地服务</a>及<a href="https://github.com/kiwi499/ai-investment-dashboard/blob/main/code-and-data/ai_assistant.py">受约束的 DeepSeek 问答代码</a>，供审阅与本地复现；它们不是在线服务。</p>
       <p>本地运行须下载仓库并执行 <code>python code-and-data/server.py</code>，打开 <code>http://127.0.0.1:8766/</code>。DeepSeek 密钥只由个人在本地配置，不能上传仓库或放入浏览器；模型只识别问题和挑选服务端计算的相关证据，不自行生成金额。</p>
     </article></section>
     <section class="section"><div class="section-title"><div><h2>数据来源与解释边界</h2></div></div><article class="panel">
@@ -21,7 +21,7 @@
         <a href="./data/ai-investment/processed/quality_report.json">清洗质量报告</a>与
         <a href="./data/ai-investment/processed/cset_country_field_year.csv">CSET 处理表</a>供核查。
         CSET/ETO <a href="https://zenodo.org/records/22772306">Country AI Activity Metrics</a> 标注 CC BY-NC 4.0；OWID 汇集的第三方数据许可须分别核验。</p>
-      <p><a href="./data/ai-investment/download.py">下载脚本</a>与<a href="./data/ai-investment/clean.py">清洗脚本</a>已公开；原始 ZIP 和部分源文件不在仓库中。要重建处理表，须先按来源许可取得与 manifest 哈希一致的原始快照；重新联网下载的版本可能变化，不能保证与快照相同。</p>
+      <p><a href="https://github.com/kiwi499/ai-investment-dashboard/blob/main/data/ai-investment/download.py">下载脚本</a>与<a href="https://github.com/kiwi499/ai-investment-dashboard/blob/main/data/ai-investment/clean.py">清洗脚本</a>已公开；原始 ZIP 和部分源文件不在仓库中。要重建处理表，须先按来源许可取得与 manifest 哈希一致的原始快照；重新联网下载的版本可能变化，不能保证与快照相同。</p>
       <p>企业领域标签可重叠，施工并不全是 AI 专用投资，用电占比不是资本开支；网站的描述性对照不构成因果或投资建议。本项目尚未开展系统性问答准确率或用户理解度评估。</p>
       <p>发布仓库的 <code>README.md</code>、<code>CODE-AND-DATA.md</code> 和 <code>DATA-SOURCES.md</code> 含更完整的复现及许可说明；代码许可证由作者另行决定。</p>
     </article></section>
