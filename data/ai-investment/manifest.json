@@ -1,0 +1,166 @@
+{
+  "checked_at_utc": "2026-12-03T10:39:36.039220+00:00",
+  "files": [
+    {
+      "path": "owid/ai_private_investment_by_region.csv",
+      "bytes": 1685,
+      "sha256": "1641fc634a8f56da1ff579d473cf6ccd33902d5d95c8d6ac043ea8271f60ddfc",
+      "source_url": "https://ourworldindata.org/grapher/private-investment-in-artificial-intelligence.csv?v=1&csvType=full&useColumnShortNames=false",
+      "rows_excluding_header": 52
+    },
+    {
+      "path": "owid/ai_private_investment_by_region.metadata.json",
+      "bytes": 3860,
+      "sha256": "cc4882df55c2345a0f999ff30f81ad43f65bf308a603b040ad4e54f06d138a96",
+      "source_url": "https://ourworldindata.org/grapher/private-investment-in-artificial-intelligence.metadata.json?v=1&csvType=full&useColumnShortNames=false"
+    },
+    {
+      "path": "owid/cset_ai_private_funding_by_country.csv",
+      "bytes": 23976,
+      "sha256": "d1ac3805299a2ba01e3d6a4e8362eb39d23c9aaac673e22ba973ae41f4b19f26",
+      "source_url": "https://ourworldindata.org/grapher/private-investment-in-artificial-intelligence-cset.csv?v=1&csvType=full&useColumnShortNames=false",
+      "rows_excluding_header": 897
+    },
+    {
+      "path": "owid/cset_ai_private_funding_by_country.metadata.json",
+      "bytes": 4671,
+      "sha256": "db23da1524bf9756cb3f34e97bafdee8e8a88a19c8fdf7d076cab01e246e06dd",
+      "source_url": "https://ourworldindata.org/grapher/private-investment-in-artificial-intelligence-cset.metadata.json?v=1&csvType=full&useColumnShortNames=false"
+    },
+    {
+      "path": "owid/ai_corporate_deals_by_type.csv",
+      "bytes": 2114,
+      "sha256": "d9959b89e7fbcd1c140b4e0db40c350142eddc78bbb5cd3a356f3611de7ab673",
+      "source_url": "https://ourworldindata.org/grapher/corporate-investment-in-artificial-intelligence-by-type.csv?v=1&csvType=full&useColumnShortNames=false",
+      "rows_excluding_header": 65
+    },
+    {
+      "path": "owid/ai_corporate_deals_by_type.metadata.json",
+      "bytes": 4319,
+      "sha256": "19ecf5cf9e011d8ce755448c684a04d7ad8bfb1c740de4a371f3e1cebf07fbec",
+      "source_url": "https://ourworldindata.org/grapher/corporate-investment-in-artificial-intelligence-by-type.metadata.json?v=1&csvType=full&useColumnShortNames=false"
+    },
+    {
+      "path": "owid/generative_ai_external_funding.csv",
+      "bytes": 271,
+      "sha256": "ed974770bd218b67ee05b295595c800b0f61bc10dc5dbc68fba03caf77247f85",
+      "source_url": "https://ourworldindata.org/grapher/global-investment-in-generative-ai.csv?v=1&csvType=full&useColumnShortNames=false",
+      "rows_excluding_header": 7
+    },
+    {
+      "path": "owid/generative_ai_external_funding.metadata.json",
+      "bytes": 3780,
+      "sha256": "d3a125dd14816711f77984d5d7e40b090d6658b9490e4b735a98587f8ceb95fd",
+      "source_url": "https://ourworldindata.org/grapher/global-investment-in-generative-ai.metadata.json?v=1&csvType=full&useColumnShortNames=false"
+    },
+    {
+      "path": "owid/us_data_center_construction_monthly.csv",
+      "bytes": 5557,
+      "sha256": "f1705a3defb4fc5d9e2c2f98fff2aa9b873ceca9787f0d376b38473fca5c4f72",
+      "source_url": "https://ourworldindata.org/grapher/monthly-spending-data-center-us.csv?v=1&csvType=full&useColumnShortNames=false",
+      "rows_excluding_header": 152
+    },
+    {
+      "path": "owid/us_data_center_construction_monthly.metadata.json",
+      "bytes": 4333,
+      "sha256": "f81b58af0669c1740a65a058d99d46b11b7571d30c8a174fff5d647dee74883a",
+      "source_url": "https://ourworldindata.org/grapher/monthly-spending-data-center-us.metadata.json?v=1&csvType=full&useColumnShortNames=false"
+    },
+    {
+      "path": "owid/data_center_electricity_demand_share.csv",
+      "bytes": 1661,
+      "sha256": "e75abbff87b75b37c9f490416b5f6915243c2757a9639987d630845098c73ee4",
+      "source_url": "https://ourworldindata.org/grapher/data-centers-share-electricity-demand.csv?v=1&csvType=full&useColumnShortNames=false",
+      "rows_excluding_header": 40
+    },
+    {
+      "path": "owid/data_center_electricity_demand_share.metadata.json",
+      "bytes": 3345,
+      "sha256": "8a0241a75ce3c6f84ca8220267649fc660be00f11e5273a4222abd9b71f6c4fb",
+      "source_url": "https://ourworldindata.org/grapher/data-centers-share-electricity-demand.metadata.json?v=1&csvType=full&useColumnShortNames=false"
+    },
+    {
+      "path": "epoch/ai_companies_funding_rounds.csv",
+      "bytes": 45332,
+      "sha256": "5bda4090c62346c70193f4dfa39d137c865f7531e89e0f6422c25538793b55a0",
+      "source_url": "https://epoch.ai/data/ai_companies_funding_rounds.csv",
+      "rows_excluding_header": 60
+    },
+    {
+      "path": "epoch/all_ai_models.csv",
+      "bytes": 6968027,
+      "sha256": "57e1229010320522f95d4ece38d010cae2cfdd42d4364de37dad68c3febec394",
+      "source_url": "https://epoch.ai/data/all_ai_models.csv",
+      "rows_excluding_header": 3732
+    },
+    {
+      "path": "cset/country_ai_activity_metrics.zip",
+      "bytes": 3319610,
+      "sha256": "499647c0e1d55cdf5fca0c16ebc0d329bcbe99e1d4ca2578055d7c5c035256d5",
+      "source_url": "https://zenodo.org/api/records/22772306/files/cat.zip/content"
+    },
+    {
+      "path": "cset/extracted/companies_yearly_disclosed.csv",
+      "bytes": 583132,
+      "sha256": "506c6b307bdd504ab78b2bf833c12b3954c95d8f5875ae11e3580f31cac9f89a",
+      "source_url": "https://zenodo.org/records/22772306",
+      "rows_excluding_header": 14659
+    },
+    {
+      "path": "cset/extracted/patents_yearly_granted.csv",
+      "bytes": 597569,
+      "sha256": "fb573e7f89f85a7cd63704cd3badc5ee454c3b29b6f167bcc5c5cf2d8e306a72",
+      "source_url": "https://zenodo.org/records/22772306",
+      "rows_excluding_header": 14223
+    },
+    {
+      "path": "cset/extracted/publications_yearly_citations.csv",
+      "bytes": 280880,
+      "sha256": "3a88d8913e1bce1fafeb3d24a1f78366672e0ca7200242b68ee78e98e3d3a70b",
+      "source_url": "https://zenodo.org/records/22772306",
+      "rows_excluding_header": 8303
+    },
+    {
+      "path": "cset/extracted/patents_summary.csv",
+      "bytes": 79407,
+      "sha256": "d12593d7e824038c22d30aea55a7da48307c9d1ed7c42fd1a1286da67660ac77",
+      "source_url": "https://zenodo.org/records/22772306",
+      "rows_excluding_header": 2310
+    },
+    {
+      "path": "cset/extracted/publications_summary.csv",
+      "bytes": 35506,
+      "sha256": "66afdc284157cf70facf0e7ef055c520eb5a74987ca2e65c36a38a19f19efb7d",
+      "source_url": "https://zenodo.org/records/22772306",
+      "rows_excluding_header": 1053
+    },
+    {
+      "path": "cset/extracted/companies_summary.csv",
+      "bytes": 87967,
+      "sha256": "e8e69e45d09e5e35ae109bcac18b06534950baf4bc9597588bfa4e420fedfba3",
+      "source_url": "https://zenodo.org/records/22772306",
+      "rows_excluding_header": 2642
+    },
+    {
+      "path": "cset/extracted/publications_yearly_articles.csv",
+      "bytes": 323769,
+      "sha256": "5afe3b3a765e4ff4f27cc721683350cbf6654c68721bb3d4fc2f8c62b51c8ea1",
+      "source_url": "https://zenodo.org/records/22772306",
+      "rows_excluding_header": 8542
+    },
+    {
+      "path": "cset/extracted/patents_yearly_applications.csv",
+      "bytes": 667048,
+      "sha256": "9d61d62fca200355586d5203e1b72e5315b8b5e8735823cdfef7f6e3f4bab4fb",
+      "source_url": "https://zenodo.org/records/22772306",
+      "rows_excluding_header": 15972
+    },
+    {
+      "path": "cset/extracted/companies_yearly_estimated.csv",
+      "bytes": 663062,
+      "sha256": "598ffead1722a8f5c00b7221f039c706b8b3025b4bd88f7117067750f9b4ecae",
+      "source_url": "https://zenodo.org/records/22772306",
+      "rows_excluding_header": 16587
+    }
+  ]
+}

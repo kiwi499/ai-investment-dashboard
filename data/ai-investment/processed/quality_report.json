@@ -1,0 +1,53 @@
+{
+  "snapshot_checked_at_utc": "2026-12-03T10:39:36.039220+00:00",
+  "inputs": {
+    "owid/ai_private_investment_by_region.csv": {
+      "rows": 52,
+      "blank_values": 0
+    },
+    "owid/generative_ai_external_funding.csv": {
+      "rows": 7,
+      "blank_values": 0
+    },
+    "owid/us_data_center_construction_monthly.csv": {
+      "rows": 152,
+      "blank_values": 0
+    },
+    "owid/data_center_electricity_demand_share.csv": {
+      "rows": 40,
+      "blank_values": 0
+    },
+    "cset/extracted/companies_yearly_disclosed.csv": {
+      "rows": 14659,
+      "incomplete_rows_retained_with_flag": 0,
+      "missing_values": 0,
+      "2026_excluded_from_annual_comparison": 1128,
+      "geographic_rows_excluded": 194
+    },
+    "cset/extracted/companies_yearly_estimated.csv": {
+      "rows": 16587,
+      "incomplete_rows_retained_with_flag": 0,
+      "missing_values": 0,
+      "2026_excluded_from_annual_comparison": 1354,
+      "geographic_rows_excluded": 249
+    },
+    "epoch/ai_companies_funding_rounds.csv": {
+      "rows": 60,
+      "not_closed_excluded": 3,
+      "missing_equity_retained_as_case": 4,
+      "with_debt_separate": 3
+    }
+  },
+  "outputs": {
+    "owid_indicators.csv": 251,
+    "cset_country_field_year.csv": 28321,
+    "epoch_closed_rounds.csv": 57
+  },
+  "rules": [
+    "Raw files verified against manifest SHA-256 and never overwritten",
+    "2026 CSET rows excluded from complete-year comparison",
+    "Geographic rows excluded from dashboard dataset by project scope; original source archive not edited",
+    "CSET completeness flag preserved for retained rows (all retained rows are true in this snapshot)",
+    "Only closed Epoch rounds retained; equity and debt remain separate"
+  ]
+}
