@@ -11,6 +11,6 @@
 
 **本站不支持在线 DeepSeek 问答。** GitHub Pages 只提供静态文件，无法运行 Python 后端，也无法隐藏 API 密钥。不要把密钥写入 JavaScript、公开仓库或 Issues。原始本地版的受约束问答代码、处理后数据与运行方法见 [代码与数据说明](CODE-AND-DATA.md)；页面上的“问答说明”只解释这一边界，不承诺可在线提问。
 
-这是课程原型，未创建 GitHub 仓库、未发布网址。上线前请人工核查 `DATA-SOURCES.md` 所述来源许可；CSET 数据标注为 **CC BY-NC 4.0**。公开仓库不等于代码已经选择开放源码许可，作者可自行决定并添加 LICENSE。
+课程展示地址：https://kiwi499.github.io/ai-investment-dashboard/ ，仓库：https://github.com/kiwi499/ai-investment-dashboard 。请核查 `DATA-SOURCES.md` 所述来源许可；CSET 数据标注为 **CC BY-NC 4.0**。公开仓库不等于代码已经选择开放源码许可，作者可自行决定并添加 LICENSE。
 
 重新生成站点：在课程工作区根目录运行 `python build_github_pages.py`；确认选定页面/处理表改动后，运行 `python build_github_pages.py --refresh` 显式刷新生成文件。这个命令只处理白名单文件，不修改论文正文或附录。
